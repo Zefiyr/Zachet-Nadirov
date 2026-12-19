@@ -1,0 +1,26 @@
+body {
+    background: #8ff8ff;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.catalogg {
+    background: #d8fcff;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+#names {
+    margin-top: 8px;
+    margin-bottom: 16px;
+    color: #333;
+}
+
+#search {
+    margin-top: 10px;
+    padding: 10px;
+    background: hsl(252, 100%, 50%);
+    border-radius: 10px;
+}
