@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог оборудования</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="catalogg">
+        <h1>Каталог оборудования</h1>
+
+        <div>
+            Категория
+            <select id="catal">
+                <option value="Все категории">Все категории</option>
+                <option value="Видео">Видео</option>
+                <option value="Аудио">Аудио</option>
+                <option value="Свет">Свет</option>
+            </select>
+
+            <input type="checkbox" id="ava">
+            <label for="ava">Только в наличии</label>
+        </div>
+
+        <div id="catalog"></div>
+
+        <button id="btnNames">Показать названия</button>
+        <div id="names"></div>
+
+        <h3>Поиск по инвентарному коду</h3>
+        <div>
+            Код <input type="text" id="codeInput">
+            <button id="btnF">Найти</button>
+        </div>
+        <div id="search"></div>
+    </div>
+
+    <script src="srcipt.js"></script>
+</body>
+
+</html>
